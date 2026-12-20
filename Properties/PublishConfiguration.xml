@@ -34,6 +34,9 @@ The change is not permanent. Remove the mod and the original limits come back th
 The code and the icon were created with an AI assistant (Claude), directed and tested in game by the author.
 
 ## Patch notes
+Version 1.0.2
+- Improved visual screenshots of the mod, no functionality changes
+
 Version 1.0.1
 - Updated for game version 1.7.0. No gameplay changes
 
@@ -46,10 +49,11 @@ Version 1.0.0
 	<!--Thumbnail-->
 	<Thumbnail Value="Properties/Thumbnail.png" />
 	<!--Screenshot, can be set multiple times-->
-	<Screenshot Value="Properties/Screenshots/01-power-line-capacity.png" />
-	<Screenshot Value="Properties/Screenshots/02-power-plant-grid.png" />
-	<Screenshot Value="Properties/Screenshots/03-plants-overview.png" />
-	<Screenshot Value="Properties/Screenshots/04-transmission-towers.png" />
+	<Screenshot Value="Properties/Screenshots/00-hero.jpg" />
+	<Screenshot Value="Properties/Screenshots/01-power-line-capacity.jpg" />
+	<Screenshot Value="Properties/Screenshots/02-power-plant-grid.jpg" />
+	<Screenshot Value="Properties/Screenshots/03-plants-overview.jpg" />
+	<Screenshot Value="Properties/Screenshots/04-transmission-towers.jpg" />
 	<!--Tag, can be set multiple times. At least one is required-->
 	<Tag Value="Code Mod" />
 	<!--AI disclosure. The allowed AiTag values come from Paradox Mods at publish time; an unknown
@@ -59,14 +63,13 @@ Version 1.0.0
 	<!--Link to the forum post where the mod can be discussed-->
 	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/unlimited-power-lines-mod-discussion.1952951/" />
 	<!--Version of the mod-->
-	<ModVersion Value="1.0.1" />
+	<ModVersion Value="1.0.2" />
 	<!--Recommended version of the base game to use the mod-->
 	<GameVersion Value="1.7.*" />
 	<!--Change log for new version. Single line or multi line. Supports a minimal markdown subset-->
 	<ChangeLog>
-Version 1.0.1
-- Updated for game version 1.7.0
-- No gameplay changes
+Version 1.0.2
+- Improved visual screenshots of the mod, no functionality changes
 	</ChangeLog>
 	<!--External link, can be set multiple times. Supported types are "discord", "github", "youtube", "twitch", "twitter", "x", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme", "bluesky"-->
 	<ExternalLink Type="github" Url="https://github.com/Azzadeltta/Unlimited-Power-Lines-Cities-Skylines-II-Mod" />

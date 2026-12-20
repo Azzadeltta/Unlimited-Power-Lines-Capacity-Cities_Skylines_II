@@ -1,5 +1,10 @@
 # Unlimited Power Lines
 
+[![PDX Mods subscribers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.paradox-interactive.com%2Fmods%3FmodId%3D170389%26os%3Dwindows&query=%24.modDetail.subscriptions&label=PDX%20Mods&suffix=%20subscribers&color=2d6cdf&cacheSeconds=3600)](https://mods.paradoxplaza.com/mods/170389/Windows)
+[![Likes](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.paradox-interactive.com%2Fmods%3FmodId%3D170389%26os%3Dwindows&query=%24.modDetail.ratingsTotal&label=likes&color=e05d6f&cacheSeconds=3600)](https://mods.paradoxplaza.com/mods/170389/Windows)
+[![Mod version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.paradox-interactive.com%2Fmods%3FmodId%3D170389%26os%3Dwindows&query=%24.modDetail.userModVersion&label=version&color=3fb950&cacheSeconds=3600)](https://mods.paradoxplaza.com/mods/170389/Windows)
+[![Game version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.paradox-interactive.com%2Fmods%3FmodId%3D170389%26os%3Dwindows&query=%24.modDetail.requiredVersion&label=Cities%3A%20Skylines%20II&color=8a63d2&cacheSeconds=3600)](https://mods.paradoxplaza.com/mods/170389/Windows)
+
 <img src="Properties/Thumbnail.png" alt="Unlimited Power Lines icon" width="256">
 
 A Cities: Skylines II mod that raises high-voltage power lines from 400 MW to 100,000 MW, so a single line can carry everything a city produces.
@@ -27,13 +32,15 @@ High-voltage lines are capped at 400 MW each. A growing city ends up with bundle
 
 ## Screenshots
 
-![Power line tooltip showing a capacity of 100,000 MW](Properties/Screenshots/01-power-line-capacity.png)
+![Unlimited Power Lines: high-voltage lines carry 100,000 MW instead of 400 MW](Properties/Screenshots/00-hero.jpg)
 
-![Power plants feeding shared high-voltage lines, in the electricity view](Properties/Screenshots/02-power-plant-grid.png)
+![Power line tooltip showing the new capacity of 100,000 MW](Properties/Screenshots/01-power-line-capacity.jpg)
 
-![Eight power plants connected to one line corridor, seen from above](Properties/Screenshots/03-plants-overview.png)
+![Power plants feeding one shared high-voltage line, all 2,535 MW exported](Properties/Screenshots/02-power-plant-grid.jpg)
 
-![Transmission towers carrying power away from the plants](Properties/Screenshots/04-transmission-towers.png)
+![Eight plants, one corridor, perfect flow: 4,913 MW out, with the flow direction fixed](Properties/Screenshots/03-plants-overview.jpg)
+
+![Transmission towers with the flow overlay, 1,193 MW exported](Properties/Screenshots/04-transmission-towers.jpg)
 
 ## Compatibility
 
@@ -69,6 +76,9 @@ The mod's files end up in `dist\UnlimitedPowerLines`.
 To try a build in the game, add `-p:DeployLocal=true`. This also copies it into the game's local `Mods` folder. If you are subscribed to the published mod, turn it off in your playset first, because the game does not load two copies of the same mod.
 
 ## Changelog
+
+**1.0.2**
+- Improved visual screenshots of the mod, no functionality changes
 
 **1.0.1**
 - Updated for game version 1.7.0. No gameplay changes.
